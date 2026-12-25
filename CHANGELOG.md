@@ -5,6 +5,8 @@ All notable changes to mshell are documented here. This project adheres to
 
 ## Unreleased
 
+## 0.16.1 — 2026-12-25
+
 ### Added
 
 - **`Win+c` opens a capture submap** in the default config: `s` takes a
