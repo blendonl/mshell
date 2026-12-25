@@ -240,8 +240,8 @@ It is written to work whichever installer options you picked:
   `--daemon` so it opens instantly, and mshell's built-in launcher otherwise.
 - **Notifications and tray** — mnotify is started with the session when it is
   installed; `Win+n` opens its history and `Win+Shift+n` the tray icons.
-- **Screenshots** (`Win+Shift+s`, `Win+PrintScreen`) use mcapture when it is
-  installed and Windows' own snipping overlay otherwise.
+- **Screenshots** (`Win+c`, `Win+Shift+s`, `Win+PrintScreen`) use mcapture when
+  it is installed and Windows' own snipping overlay otherwise.
 
 It looks for each companion under `C:\Program Files\mshell\<app>` (where the
 MSI puts it) and `%LOCALAPPDATA%\Programs\<app>` (where its own installer
@@ -297,6 +297,7 @@ so none of the numbered desktops has to exist in advance.
 | `` ` `` · `Shift+` `` ` `` | Scratchpad toggle · mark |
 | `b` | Hide / show the bar |
 | `Shift+s` · `PrintScreen` | Screenshot region · screen |
+| `c`, then `s` · `w` · `f` | Screenshot region · window · screen (the **capture** submap) |
 | `n` · `Shift+n` | Notification history · tray icons |
 | `Shift+r` · `Shift+u` | Reload config · install the latest release |
 

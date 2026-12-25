@@ -5,6 +5,13 @@ All notable changes to mshell are documented here. This project adheres to
 
 ## Unreleased
 
+### Added
+
+- **`Win+c` opens a capture submap** in the default config: `s` takes a
+  screenshot of a region, `w` of a window, `f` of the screen. `Win+Shift+s` and
+  `Win+PrintScreen` still work. An existing `init.lua` is not changed; copy the
+  submap from `init.lua.new` to get it.
+
 ## 0.16.0 — 2026-10-27
 
 ### Changed

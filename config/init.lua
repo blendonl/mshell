@@ -231,6 +231,13 @@ mshell.keys.submap("apps", {
     y = { notifications("--tray"),     desc = "tray icons" },
 })
 
+mshell.keys.submap("capture", {
+    s = { capture("--select"), desc = "screenshot: region" },
+    w = { capture("--window"), desc = "screenshot: window" },
+    f = { capture("--screen"), desc = "screenshot: screen" },
+})
+mshell.keys.bind({mod}, "c", "capture", { desc = "capture" })
+
 mshell.keys.submap("media", {
     k = mshell.media.volume.up,
     j = mshell.media.volume.down,
