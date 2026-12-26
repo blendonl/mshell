@@ -399,7 +399,7 @@ void desktop_switch(const wchar_t *name) {
     int target_id = g.desktops[slot].id;
 
     int span = desktop_monitor_span();
-    int md[MAX_MONITORS];
+    int md[MAX_MONITORS] = {0};
     for (int m = 0; m < span; m++) md[m] = desktop_on_monitor(m);
 
     int shown     = desktop_visible_on(md, span, target_id);
