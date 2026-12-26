@@ -11,7 +11,7 @@
 
     <SummaryInformation Description="Keyboard-driven tiling window manager shell for Windows" />
 
-    <MajorUpgrade Schedule="afterInstallInitialize"
+    <MajorUpgrade Schedule="afterInstallExecute"
                   DowngradeErrorMessage="A newer version of mshell is already installed." />
     <MediaTemplate EmbedCab="yes" />
 
@@ -197,8 +197,10 @@
     <InstallExecuteSequence>
       <Custom Action="UnstageRunningImages" Before="StageRunningImages"
               Condition="WIX_UPGRADE_DETECTED AND NOT Installed" />
-      <Custom Action="StageRunningImages" Before="RemoveExistingProducts"
+      <Custom Action="StageRunningImages" After="InstallInitialize"
               Condition="WIX_UPGRADE_DETECTED AND NOT Installed" />
+      <InstallExecute After="StageRunningImages"
+                      Condition="WIX_UPGRADE_DETECTED AND NOT Installed" />
       <Custom Action="RevertTweaks" Before="RemoveRegistryValues"
               Condition="(&amp;Tweaks = 2) AND (!Tweaks = 3) AND NOT UPGRADINGPRODUCTCODE" />
       <Custom Action="DeleteHelperTask" Before="RemoveFiles"
