@@ -5,6 +5,14 @@ All notable changes to mshell are documented here. This project adheres to
 
 ## Unreleased
 
+### Fixed
+
+- **Upgrading an installed mshell works again.** The 0.16.1 MSI stopped with
+  error 2613 (exit 1603) on any PC that already had mshell from an MSI, whether
+  run by hand or through `config.update`, because it queued the rename of the
+  running images before removing the old version without executing it first.
+  Fresh installs were not affected.
+
 ## 0.16.1 — 2026-12-25
 
 ### Added

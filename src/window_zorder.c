@@ -134,7 +134,7 @@ void window_resink(void) {
     }
 
     HWND     bottom_up[SINK_WALK_MAX];
-    SinkSlot slots[SINK_WALK_MAX];
+    SinkSlot slots[SINK_WALK_MAX] = {0};
     int      n   = 0;
     HWND     top = GetTopWindow(NULL);
     for (HWND h = top ? GetWindow(top, GW_HWNDLAST) : NULL;
